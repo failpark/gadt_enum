@@ -7,3 +7,7 @@ asm:
 
 asm-release:
 	cargo rustc --release -- --emit asm
+	just view
+
+view:
+	bat --style=plain target/release/deps/*.s
